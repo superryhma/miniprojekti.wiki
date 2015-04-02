@@ -13,6 +13,7 @@
       "updated_at": "2015-03-31T17:22:47Z",
       "type": "book",
       "fields": {
+        "name": "MSAM",
         "author": {"value": "Matti", "required": true},
         "title": {"value": "Sammakkokirja", "required": true},
         "year": {"value": 2013, "required": true},
@@ -40,6 +41,7 @@
   "updated_at": "2015-03-31T17:22:47Z",
   "type": "book",
   "fields": {
+    "name": "MSAM",
     "author": {"value": "Matti", "required": true},
     "title": {"value": "Sammakkokirja", "required": true},
     "year": {"value": 2013, "required": true},
@@ -69,6 +71,7 @@
 {
   "type": "article",
   "fields": {
+    "name": "AB",
     "author": "A",
     "title": "B",
     "year": 2015,
