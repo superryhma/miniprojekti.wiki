@@ -8,12 +8,12 @@
   "references": [
     {
       "id": 16,
+      "name": "MSAM",
       "url": "/api/references/16",
       "created_at": "2015-03-31T17:09:27Z",
       "updated_at": "2015-03-31T17:22:47Z",
       "type": "book",
       "fields": {
-        "name": "MSAM",
         "author": {"value": "Matti", "required": true},
         "title": {"value": "Sammakkokirja", "required": true},
         "year": {"value": 2013, "required": true},
@@ -35,13 +35,13 @@
 ```json
 {
   "id": 16,
+  "name": "MSAM",
   "url": "/api/references/16",
   "success": true,
   "created_at": "2015-03-31T17:09:27Z",
   "updated_at": "2015-03-31T17:22:47Z",
   "type": "book",
   "fields": {
-    "name": "MSAM",
     "author": {"value": "Matti", "required": true},
     "title": {"value": "Sammakkokirja", "required": true},
     "year": {"value": 2013, "required": true},
@@ -70,8 +70,8 @@
 ```json
 {
   "type": "article",
+  "name": "AB",
   "fields": {
-    "name": "AB",
     "author": "A",
     "title": "B",
     "year": 2015,
