@@ -113,8 +113,8 @@
   "types": [
     {
       "name": "article",
-      "required": ["author", "title", "publisher", "year"],
-      "optional": ["volume", "series", "address", "edition", "month", "note", "key"]
+      "required": ["author", "title", "journal", "year", "volume"],
+      "optional": ["number", "pages", "month", "note", "key"]
     },
     {
       "name": "book",
