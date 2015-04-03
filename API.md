@@ -102,3 +102,25 @@
   "error": "missing field author"
 }
 ```
+
+# GET /api/types
+
+## RESPONSE 200
+
+```json
+{
+  "success": true,
+  "types": [
+    {
+      "name": "article",
+      "required": ["author", "title", "publisher", "year"],
+      "optional": ["volume", "series", "address", "edition", "month", "note", "key"]
+    },
+    {
+      "name": "book",
+      "required": ["author", "title", "year", "publisher"],
+      "optional": ["volume", "series", "address", "edition", "month", "note", "key"]
+    }
+  ]
+}
+```
