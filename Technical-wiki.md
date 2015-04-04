@@ -1,5 +1,3 @@
-Technical wiki
-
 Jos tavitset kertausta useimmiten käytetyistä HTTP metodeista POST ja GET, niin lue [http://www.w3schools.com/tags/ref_httpmethods.asp](http://www.w3schools.com/tags/ref_httpmethods.asp).
 
 Projektin arkkitehtuurin ja teknisten ratkaisujen ymmärtämiseen voi löytyä hyvää materiaalia osoitteesta [http://wepa-2014.herokuapp.com/material/public_html/index.html](http://wepa-2014.herokuapp.com/material/public_html/index.html).
