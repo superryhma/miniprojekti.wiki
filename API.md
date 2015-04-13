@@ -14,11 +14,11 @@
       "updated_at": "2015-03-31T17:22:47Z",
       "type": "book",
       "fields": {
-        "author": {"value": "Matti", "required": true},
-        "title": {"value": "Sammakkokirja", "required": true},
-        "year": {"value": 2013, "required": true},
-        "publisher": {"value": "Otava", "required": true},
-        "pages": {"value": 512, "required": false}
+        "author": "Matti",
+        "title": "Sammakkokirja",
+        "year": "2013",
+        "publisher": "Otava",
+        "pages": "512"
       },
       "tags": [
         "suomi"
@@ -42,11 +42,11 @@
   "updated_at": "2015-03-31T17:22:47Z",
   "type": "book",
   "fields": {
-    "author": {"value": "Matti", "required": true},
-    "title": {"value": "Sammakkokirja", "required": true},
-    "year": {"value": 2013, "required": true},
-    "publisher": {"value": "Otava", "required": true},
-    "pages": {"value": 512, "required": false}
+    "author": "Matti",
+    "title": "Sammakkokirja",
+    "year": "2013",
+    "publisher": "Otava",
+    "pages": "512"
   },
   "tags": [
     "suomi"
