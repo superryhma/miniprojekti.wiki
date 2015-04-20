@@ -59,7 +59,28 @@
 ```json
 {
   "success": false,
-  "error": "Reference not found"
+  "error": "404 Not Found",
+  "description": "Reference not found"
+}
+```
+
+# DELETE /api/references/:id
+
+## RESPONSE 200
+
+```json
+{
+  "success": true
+}
+```
+
+## RESPONSE 404
+
+```json
+{
+  "success": false,
+  "error": "404 Not Found",
+  "description": "Reference not found"
 }
 ```
 
@@ -99,7 +120,8 @@
 ```json
 {
   "success": false,
-  "error": "missing field author"
+  "error": "400 Bad Request",
+  "description": "missing field author"
 }
 ```
 
