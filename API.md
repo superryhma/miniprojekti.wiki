@@ -64,6 +64,34 @@
 }
 ```
 
+# GET /api/references/namesuggestion/
+
+## REQUEST
+
+```json
+{
+  "author": "Luukkainen, M. and Vihavainen, M.",
+  "year": "1997"
+}
+```
+
+## RESPONSE 200
+
+```json
+{
+  "name": "Luukkainen2014"
+}
+
+## RESPONSE 500
+
+```json
+{
+  "success": false,
+  "error": "500 The server encountered an unexpected condition which prevented it from fulfilling the request",
+  "description": "Name suggestion creation failed"
+}
+```
+
 # DELETE /api/references/:id
 
 ## RESPONSE 200
