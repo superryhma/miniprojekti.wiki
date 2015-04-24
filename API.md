@@ -79,6 +79,7 @@
 
 ```json
 {
+  "success": true,
   "name": "Luukkainen2014"
 }
 ```
