@@ -70,7 +70,7 @@
 
 ```json
 {
-  "author": "Luukkainen, M. and Vihavainen, M.",
+  "author": "Luukkainen, M. and Vihavainen, A.",
   "year": "1997"
 }
 ```
