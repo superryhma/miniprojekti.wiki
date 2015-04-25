@@ -64,16 +64,7 @@
 }
 ```
 
-# GET /api/references/namesuggestion/
-
-## REQUEST
-
-```json
-{
-  "author": "Luukkainen, M. and Vihavainen, A.",
-  "year": "1997"
-}
-```
+# GET /api/references/namesuggestion?author=Luukkainen%2C%20M.%20and%20Vihavainen%2C%20A.&year=1997
 
 ## RESPONSE 200
 
